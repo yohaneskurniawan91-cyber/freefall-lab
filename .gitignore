@@ -1,0 +1,5 @@
+.venv/
+.venv-freefall/
+__pycache__/
+*.pyc
+.DS_Store
